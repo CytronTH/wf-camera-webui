@@ -1,0 +1,67 @@
+[
+    {
+        "id": "wf51-w",
+        "label": "WF51 - Plane 5 - W (Side)",
+        "topics": {
+            "state": "wf51/w/state",
+            "command": "wf51/w/command",
+            "status": "wf51/status"
+        }
+    },
+    {
+        "id": "wf51-c",
+        "label": "WF51 - Plane 5 - C (Side)",
+        "focusEnabled": false,
+        "topics": {
+            "state": "wf51/c/state",
+            "command": "wf51/c/command",
+            "status": "wf51/status"
+        }
+    },
+    {
+        "id": "wf52-w",
+        "label": "WF52 - Plane 4 - W (Top)",
+        "topics": {
+            "state": "wf52/w/state",
+            "command": "wf52/w/command",
+            "status": "wf52/status"
+        }
+    },
+    {
+        "id": "wf52-c",
+        "label": "WF52 - Plane 4 - C (Top)",
+        "focusEnabled": false,
+        "topics": {
+            "state": "wf52/c/state",
+            "command": "wf52/c/command",
+            "status": "wf52/status"
+        }
+    },
+    {
+        "id": "wfzero1",
+        "label": "WFzero1 - Plane 1 (Front)",
+        "topics": {
+            "state": "wfzero1/state",
+            "command": "wfzero1/command",
+            "status": "wfzero1/status"
+        }
+    },
+    {
+        "id": "wfzero2",
+        "label": "WFzero2 - Plane 3 (Buttom)",
+        "topics": {
+            "state": "wfzero2/state",
+            "command": "wfzero2/command",
+            "status": "wfzero2/status"
+        }
+    },
+    {
+        "id": "wfzero3",
+        "label": "WFzero3 - Plane 2 (Back)",
+        "topics": {
+            "state": "wfzero3/state",
+            "command": "wfzero3/command",
+            "status": "wfzero3/status"
+        }
+    }
+]
